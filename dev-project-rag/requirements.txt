@@ -1,0 +1,9 @@
+langchain
+langchain-community
+chromadb
+ollama
+pydantic
+pyyaml
+langchain-text-splitters
+streamlit
+
